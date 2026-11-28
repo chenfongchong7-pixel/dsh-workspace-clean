@@ -1,7 +1,7 @@
 {
   "name": "dsh-workspace-clean",
   "version": "0.1.0",
-  "description": "DeepSeek Harness 工作区清理体系：智能体结束编码/探索任务后自动清理探针脚本与残留文件——先扫描分类、展示删除计划、经你确认后只进回收站；另有删除闸门插件在执行删除命令时弹原生确认卡兜底",
+  "description": "DeepSeek Harness 工作区清理工具：智能体结束编码/探索任务后自动清理探针脚本与残留文件——先扫描分类、展示删除计划、经你确认后只进回收站；另有删除闸门插件在执行删除命令时弹原生确认卡兜底",
   "type": "module",
   "main": "lib/index.js",
   "license": "MIT",
