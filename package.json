@@ -5,6 +5,11 @@
   "type": "module",
   "main": "lib/index.js",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chenfongchong7-pixel/dsh-workspace-clean.git"
+  },
+  "homepage": "https://github.com/chenfongchong7-pixel/dsh-workspace-clean#readme",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
