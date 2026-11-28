@@ -1,4 +1,4 @@
-# dsh-workspace-clean — DeepSeek Harness 工作区清理体系
+# dsh-workspace-clean — DeepSeek Harness
 
 ## 作用
 
