@@ -1,0 +1,13 @@
+{
+  "name": "dsh-workspace-clean",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 工作区清理体系：workspace-clean 技能 + delete-gate 删除审批插件",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
