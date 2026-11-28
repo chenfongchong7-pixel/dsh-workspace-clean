@@ -1,10 +1,5 @@
 # dsh-workspace-clean — DeepSeek Harness 工作区清理体系
 
-## 名称
-
-英文：dsh-workspace-clean
-华文：工作区清理
-
 ## 作用
 
 智能体结束编码/探索任务后，按统一流程清理工作区垃圾；所有删除命令必须经你确认才执行（完全权限除外）。
