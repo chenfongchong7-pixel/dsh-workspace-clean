@@ -24,7 +24,18 @@
 
 ### 安装插件
 
-方式一：GitHub
+方式一：npm（推荐）
+
+```json
+{
+  "dependencies": { "dsh-workspace-clean": "^0.1.0" },
+  "dsh": { "profile": { "bundles": ["dsh-workspace-clean"] } }
+}
+```
+
+安装依赖并重启 DSH。
+
+方式二：GitHub（源码安装）
 
 1. `git clone https://github.com/chenfongchong7-pixel/dsh-workspace-clean.git`
 2. 在 profile 的 `package.json`（如 `.dsh\profiles\desktop\package.json`）加入：
@@ -37,15 +48,6 @@
 ```
 
 3. 安装依赖并重启 DSH。
-
-方式二：npm（待发布）
-
-```json
-{
-  "dependencies": { "dsh-workspace-clean": "^0.1.0" },
-  "dsh": { "profile": { "bundles": ["dsh-workspace-clean"] } }
-}
-```
 
 ### 安装技能
 
